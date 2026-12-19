@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "API: install", "type": "shell", "command": "npm install", "options": { "cwd": "${workspaceFolder}/backend" } },
+    { "label": "API: seed demo data", "type": "shell", "command": "npm run seed", "options": { "cwd": "${workspaceFolder}/backend" } },
+    { "label": "API: tests", "type": "shell", "command": "npm test", "options": { "cwd": "${workspaceFolder}/backend" }, "group": "test" },
+    { "label": "App: pub get", "type": "shell", "command": "flutter pub get", "options": { "cwd": "${workspaceFolder}/app" } },
+    { "label": "App: tests", "type": "shell", "command": "flutter test", "options": { "cwd": "${workspaceFolder}/app" }, "group": "test" },
+    { "label": "App: build release APK", "type": "shell", "command": "flutter build apk --release", "options": { "cwd": "${workspaceFolder}/app" }, "group": "build" }
+  ]
+}
